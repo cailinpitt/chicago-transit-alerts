@@ -6,6 +6,33 @@ the syndication feeds at <https://chicagotransitalerts.app/feed.xml> (and the
 per-line/route feeds under `/feed/`). Newest first. If you build on this data,
 watch this file before pinning to the format.
 
+## 2026-12-04 — CTA trip cancellations (`cancellations.json`)
+
+**New file.** CTA began publishing trip cancellations in a GTFS-realtime feed on
+2026-12-04, trains included. `cancellations.json` reports, per service day (3 AM
+to 3 AM Chicago time) for the last 90 days:
+
+```json
+{"schema_version":1,"generated_at":1796420000000,"data_start_ts":1796415963000,"window_days":90,
+ "definition":"…",
+ "days":[{"date":"2026-12-04","coverage":0.98,
+   "train":{"blue":{"cancelled":11,"scheduled":404,"by_hour":{"12":2,"13":4}}},
+   "bus":{"95":{"cancelled":12,"scheduled":180,"by_hour":{"14":3}}}}]}
+```
+
+- **`cancelled`:** trips CTA marked `CANCELED` and confirmed: seen in at least 2
+  polls and never later seen running.
+- **`scheduled`:** trips the static GTFS schedule runs that day. Can be `null`
+  when the schedule wasn't captured for that day.
+- **Loop lines** (Brown, Orange, Pink, Purple, Yellow): every leg of a round
+  trip counts as one trip.
+- **Line keys:** train lines use full names (`brown`, `green`), as in
+  `alerts.json`; bus routes use route numbers.
+- **`by_hour`:** cancelled trips by scheduled start hour, Chicago time. Omitted
+  when there were none.
+- **`coverage`:** share of the day the feed was polled. Below ~0.95, a day may
+  undercount. The first day starts at 14:26 CST.
+
 ## 2026-11-03 — Vehicle positions move to Parquet (`positions/`)
 
 **Breaking.** The daily position archive switches from gzipped NDJSON to

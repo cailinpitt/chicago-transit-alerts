@@ -18,6 +18,11 @@ import {
 import { topLevelTrail } from '../lib/breadcrumbs.js';
 import { BUS_ROUTE_NAMES, formatBusRoute } from '../lib/busRoutes.js';
 import { cancellationInfo } from '../lib/cancellation.js';
+import {
+  computeCtaCancellationStats,
+  fetchCtaCancellations,
+  isLoopLine,
+} from '../lib/ctaCancellations.js';
 import { normalizeTrainLine, TRAIN_LINES } from '../lib/ctaLines.js';
 import {
   formatChicagoDay,
@@ -39,6 +44,7 @@ import { buildStationIndex } from '../lib/stations.js';
 import ActiveAlerts from './ActiveAlerts.jsx';
 import Breadcrumb from './Breadcrumb.jsx';
 import CollapsibleSection from './CollapsibleSection.jsx';
+import CtaCancellationStats from './CtaCancellationStats.jsx';
 import Footer from './Footer.jsx';
 import Header from './Header.jsx';
 import HourOfWeekHeatmap from './HourOfWeekHeatmap.jsx';
@@ -230,6 +236,7 @@ export default function LinePage({ kind, lineId }) {
   const now = useNow();
   const [data, setData] = useState(null);
   const [accessibilityData, setAccessibilityData] = useState(null);
+  const [ctaCancellations, setCtaCancellations] = useState(null);
   const [error, setError] = useState(null);
   const [search, setSearch] = useState('');
 
@@ -275,7 +282,13 @@ export default function LinePage({ kind, lineId }) {
       .catch(() => {
         // Accessibility data is supplemental; line pages still render without it.
       });
-  }, [isKnown, effectiveLineId]);
+    if (kind !== 'metra')
+      fetchCtaCancellations()
+        .then(setCtaCancellations)
+        .catch(() => {
+          // Cancellation stats are supplemental, like accessibility.
+        });
+  }, [isKnown, effectiveLineId, kind]);
 
   // Flat view of this line's all-time set; the analytics cards read the flat
   // shape. The incident list reads nested incidents (see lineIncidents).
@@ -429,6 +442,17 @@ export default function LinePage({ kind, lineId }) {
       lineFilter: effectiveLineId,
     });
   }, [data, isMetra, lineIncidents, now, effectiveLineId]);
+
+  // CTA trip cancellations (realtime feed) for this line/route, last 30 days.
+  const ctaCancelStats = useMemo(() => {
+    if (isMetra || !ctaCancellations) return null;
+    return computeCtaCancellationStats(ctaCancellations, {
+      kind: isTrain ? 'train' : 'bus',
+      route: effectiveLineId,
+      windowDays: 30,
+      now,
+    });
+  }, [ctaCancellations, isMetra, isTrain, effectiveLineId, now]);
 
   // Worst single day for this line/route in the 90d window. Surfaced as a
   // single-line callout linking to the day-permalink — gives a quick "this
@@ -688,6 +712,12 @@ export default function LinePage({ kind, lineId }) {
               )}
 
             {isMetra && <MetraCancellationDelayStats stats={metraCancelDelay} />}
+            {!isMetra && (
+              <CtaCancellationStats
+                stats={ctaCancelStats}
+                loopLine={isTrain && isLoopLine(effectiveLineId)}
+              />
+            )}
 
             {/* Geographic station heatmap — rail only (CTA L + Metra), which
                 have line/station geometry. Hidden on bus pages. */}

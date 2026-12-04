@@ -67,6 +67,11 @@ const INCIDENT_FILES = [
     file: 'accessibility.json',
     desc: 'Elevator, escalator, and ADA outages, the data behind the accessibility page.',
   },
+  {
+    name: 'CTA trip cancellations',
+    file: 'cancellations.json',
+    desc: 'Trips CTA marked cancelled in its realtime feed, out of trips scheduled, per day for each train line and bus route (last 90 days, since Dec 4, 2026).',
+  },
 ];
 
 const POSITION_FILES = [
