@@ -32,6 +32,33 @@ const THREAD_TEXT = JSON.parse(
   ),
 );
 
+// The posted totals start May 23, but the biggest list covers every post. These
+// earlier ones were checked by hand: the bot's follow-up videos show the buses
+// spreading out again, so they weren't parked.
+const EARLIER_BIGGEST = {
+  bus: [
+    {
+      date: '2026-05-07',
+      ts: 1778162464253,
+      route: '66',
+      vehicles: 12,
+      within: '0.28 mi',
+      near: 'Grand & Union',
+      url: 'https://bsky.app/profile/ctabusinsights.chicagotransitalerts.app/post/3mlbev2lu2f2a',
+    },
+    {
+      date: '2026-05-18',
+      ts: 1779078065226,
+      route: '146',
+      vehicles: 10,
+      within: '808 ft',
+      near: 'Soldier Field & Field Museum',
+      url: 'https://bsky.app/profile/ctabusinsights.chicagotransitalerts.app/post/3mm3zm3q2hc2s',
+    },
+  ],
+};
+const FIRST_BUNCH_POST = '2026-04-17';
+
 // ---------------------------------------------------------------------------
 // Exclusion rules
 // ---------------------------------------------------------------------------
@@ -645,10 +672,15 @@ export function buildWrapped({
         minutes: String(minutes),
       };
       // Every bunch of the top sizes, never an arbitrary pick among ties.
-      const sizes = [...new Set(posts.biggest.map((b) => b.vehicles))];
-      let shown = posts.biggest.filter((b) => b.vehicles === sizes[0]);
+      const earlier = posts.earlier ?? [];
+      const biggest = [...earlier, ...posts.biggest].sort(
+        (a, b) => b.vehicles - a.vehicles || a.ts - b.ts,
+      );
+      const biggestSpan = earlier.length ? span(FIRST_BUNCH_POST, posts.to) : postedSpan;
+      const sizes = [...new Set(biggest.map((b) => b.vehicles))];
+      let shown = biggest.filter((b) => b.vehicles === sizes[0]);
       for (const size of sizes.slice(1)) {
-        const more = posts.biggest.filter((b) => b.vehicles >= size);
+        const more = biggest.filter((b) => b.vehicles >= size);
         if (more.length > 6) break;
         shown = more;
       }
@@ -658,7 +690,7 @@ export function buildWrapped({
         block,
         headline: `The biggest ${word} bunches we posted`,
         blurb: `Most ${many} seen together in one post.`,
-        period: postedSpan,
+        period: biggestSpan,
         chart: {
           type: 'timeline',
           items: shown.map((b) => ({
@@ -1382,8 +1414,12 @@ function main() {
     console.warn(`No ${file}; leaving its stories out.`);
     return null;
   };
+  const bunchPosts = optional('bunching-posts', `bunching-posts-${year}.json`);
+  for (const [mode, earlier] of Object.entries(EARLIER_BIGGEST)) {
+    if (bunchPosts?.[mode]) bunchPosts[mode].earlier = earlier;
+  }
   const { data, excluded } = buildWrapped({
-    bunchPosts: optional('bunching-posts', `bunching-posts-${year}.json`),
+    bunchPosts,
     bunchCensus: optional('bunching-positions', `bunching-positions-${year}.json`),
     alerts: read('alerts.json'),
     accessibility: mergeAccessibility(
