@@ -1,0 +1,32 @@
+{
+  "_help": "Wording for every Bluesky thread post. Edit freely, then run `npm run wrapped:cards`. Numbers stay as {placeholders} so they always match the data. Don't add the link, the poster adds it to every post. Each mode's \"quote\" line is what the other threads say when they quote post it.",
+  "bus": {
+    "quote": "See the 2026 wrapped for CTA buses:",
+    "intro": "🚌 This is the 2026 wrapped for CTA buses! A look back at bunching, speeds, and the year's alerts.",
+    "bus-bunch-total": "We posted {posted} bus bunches from {postedSpan}, each a single snapshot. Separately, bus position data shows {census} that lasted {minutes}+ minutes, {censusSpan}.",
+    "bus-bunch-biggest": "The biggest bus bunch we posted was {count} buses on {route}, near {near} on {date}.",
+    "bus-bunch-routes": "Most bunched bus routes, counting bunches of {minutes}+ minutes, {censusSpan}:\n\n{topList}",
+    "bus-bunch-hours": "Buses bunched most at {peakTimes}, {peakCount} bunches of {minutes}+ minutes, {censusSpan}.",
+    "bus-slowest": "The slowest bus we tracked was {route}, {mph} mph on weekdays with stops and traffic.",
+    "thanksgiving": "On Thanksgiving buses averaged {mph} mph, {faster}% faster than a usual Thursday.",
+    "bus-causes": "Why buses were detoured or disrupted, from CTA alerts that named a cause: {causes}."
+  },
+  "train": {
+    "quote": "See the 2026 wrapped for the 'L':",
+    "intro": "🚆 This is the 2026 wrapped for the 'L'! A look back at bunching, speeds, and the year's alerts.",
+    "train-bunch-routes": "Most bunched 'L' lines, counting bunches of {minutes}+ minutes, {censusSpan}: {top}.",
+    "train-bunch-hours": "'L' trains bunched most at {peakTimes}, {peakCount} bunches of {minutes}+ minutes, {censusSpan}.",
+    "train-speeds": "Weekday 'L' speeds with station stops: {fastLine} {fastMph} mph, {slowLine} {slowMph} mph.",
+    "cta-causes": "Why the 'L' was delayed, from CTA alerts that named a cause: {causes}.",
+    "elevator-stations": "{station} had the most elevator downtime on the 'L', {days} days of CTA elevator alerts since {since}."
+  },
+  "metra": {
+    "quote": "See the 2026 wrapped for Metra:",
+    "intro": "🚆 This is the 2026 wrapped for Metra! A look back at late trains, cancellations, and what caused them.",
+    "metra-late-total": "Since {since} we recorded {late} Metra train runs 15+ minutes late, plus {cancelled} cancelled or cut short.",
+    "metra-late-share": "Runs 15+ minutes late by line, {span}: from {highPct}% on {highLine} to {lowPct}% on {lowLine}.",
+    "metra-repeat-late": "{train} was 15+ minutes late on {days} days since {since}, more than any other Metra train we tracked.",
+    "metra-causes": "What Metra said went wrong, by late or cancelled runs: {causes}.",
+    "metra-roughest-days": "Metra's roughest day we recorded was {date}, with {count} trains late or cancelled."
+  }
+}

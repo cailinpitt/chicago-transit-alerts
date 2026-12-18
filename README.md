@@ -147,6 +147,7 @@ Client-side routing only — every path renders the SPA from the same `index.htm
 | `/stats`                | Worst-day / worst-hour / worst-station / longest-incident leaderboards, plus year-over-year and a Metra cancellations/delays section. |
 | `/compare`              | Side-by-side reliability, signal mix, and resolution-time comparison for up to 3 CTA train lines, bus routes, or Metra lines. State round-trips through `?trains=red,blue,green`, `?buses=66,X9,77`, or `?metra=up-n,bnsf`. |
 | `/accessibility`        | CTA rail and Metra station elevator, escalator, entrance, and ADA outage status and recent history. |
+| `/2026-wrapped`         | 2026 year in review: findings by agency and mode (`#bus`, `#train`, `#metra`) plus per-line/route explorers, rendered from `public/data/wrapped-2026.json` (`npm run wrapped:generate`). `npm run wrapped:cards` renders each mode's social images and thread manifest into `tmp/wrapped-cards/<mode>/`. Thread wording is in `scripts/wrapped/thread-text.json`. Bunching and speed inputs in `scripts/wrapped/*-2026.json` come from the insights repo's `scripts/wrapped/`. |
 | `/week`, `/week/:date`  | Sunday–Saturday recap of one week — counts, per-day breakdown, most-affected lines, longest incident, and a week-over-week delta. `/week` is the current week; `/week/<YYYY-MM-DD>` is the archived week containing that date (the canonical permalink uses the week's Sunday). |
 
 ## How it works

@@ -216,6 +216,12 @@ export default function BrowseMenu({ alerts, observations, align = 'right' }) {
               {/* Leading glyphs give each row a visual anchor so the block reads
                   as distinct destinations rather than a uniform gray list. The
                   fixed-width icon slot keeps the labels left-aligned. */}
+              <a href="/2026-wrapped" role="menuitem" className={ROW_LINK}>
+                <span aria-hidden="true" className="w-5 shrink-0 text-center">
+                  🎁
+                </span>
+                2026 Wrapped
+              </a>
               <a href="/week" role="menuitem" className={ROW_LINK}>
                 <span aria-hidden="true" className="w-5 shrink-0 text-center">
                   🗓️

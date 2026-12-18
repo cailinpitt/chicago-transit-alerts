@@ -13,6 +13,7 @@ import RightNow from './components/RightNow.jsx';
 import SignalBreakdown from './components/SignalBreakdown.jsx';
 import SummaryStats from './components/SummaryStats.jsx';
 import Timeline from './components/Timeline.jsx';
+import WrappedBanner from './components/WrappedBanner.jsx';
 import { useDarkMode } from './hooks/useDarkMode.js';
 import { useNow } from './hooks/useNow.js';
 import {
@@ -488,6 +489,8 @@ export default function App() {
         )}
         {data && (
           <>
+            <WrappedBanner />
+
             {/* Page-level agency scope. Sits above the status banner so it
                 governs the active-now count and every stat below — a rider
                 almost always cares about one agency at a time. */}

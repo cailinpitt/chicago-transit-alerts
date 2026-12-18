@@ -1,0 +1,1754 @@
+{
+ "schema_version": 1,
+ "year": 2026,
+ "generated_at": 1797607644614,
+ "manifest": "positions/manifests/52d2bc18a51521e96fb214185c89620f23693fe450196fb98a498331ded50073.json",
+ "from": "2026-09-28",
+ "to": "2026-12-17",
+ "reformMinutes": 10,
+ "minTogetherMinutes": {
+  "bus": 10,
+  "train": 5
+ },
+ "bus": {
+  "days": [
+   "2026-09-28",
+   "2026-09-29",
+   "2026-09-30",
+   "2026-10-01",
+   "2026-10-02",
+   "2026-10-03",
+   "2026-10-04",
+   "2026-10-05",
+   "2026-10-06",
+   "2026-10-07",
+   "2026-10-08",
+   "2026-10-09",
+   "2026-10-10",
+   "2026-10-11",
+   "2026-10-18",
+   "2026-10-19",
+   "2026-10-20",
+   "2026-10-21",
+   "2026-10-22",
+   "2026-10-23",
+   "2026-10-24",
+   "2026-10-25",
+   "2026-10-26",
+   "2026-10-27",
+   "2026-10-28",
+   "2026-10-29",
+   "2026-10-30",
+   "2026-10-31",
+   "2026-11-01",
+   "2026-11-02",
+   "2026-11-03",
+   "2026-11-06",
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17"
+  ],
+  "bunches": 53283,
+  "droppedBrief": 90144,
+  "medianMinutes": 20,
+  "sensitivity": {
+   "minTogether": [
+    {
+     "minutes": 5,
+     "bunches": 76897
+    },
+    {
+     "minutes": 10,
+     "bunches": 53283
+    },
+    {
+     "minutes": 15,
+     "bunches": 37616
+    }
+   ],
+   "reform": [
+    {
+     "minutes": 5,
+     "bunches": 53306
+    },
+    {
+     "minutes": 10,
+     "bunches": 53283
+    },
+    {
+     "minutes": 15,
+     "bunches": 53120
+    }
+   ]
+  },
+  "routes": [
+   {
+    "route": "66",
+    "bunches": 2998,
+    "vehicleHours": 23547,
+    "per100Hours": 12.7
+   },
+   {
+    "route": "53",
+    "bunches": 2437,
+    "vehicleHours": 28712,
+    "per100Hours": 8.5
+   },
+   {
+    "route": "49",
+    "bunches": 2287,
+    "vehicleHours": 22178,
+    "per100Hours": 10.3
+   },
+   {
+    "route": "82",
+    "bunches": 2225,
+    "vehicleHours": 19760,
+    "per100Hours": 11.3
+   },
+   {
+    "route": "79",
+    "bunches": 2092,
+    "vehicleHours": 24902,
+    "per100Hours": 8.4
+   },
+   {
+    "route": "151",
+    "bunches": 2091,
+    "vehicleHours": 16985,
+    "per100Hours": 12.3
+   },
+   {
+    "route": "22",
+    "bunches": 2013,
+    "vehicleHours": 17494,
+    "per100Hours": 11.5
+   },
+   {
+    "route": "20",
+    "bunches": 1956,
+    "vehicleHours": 16565,
+    "per100Hours": 11.8
+   },
+   {
+    "route": "3",
+    "bunches": 1805,
+    "vehicleHours": 18594,
+    "per100Hours": 9.7
+   },
+   {
+    "route": "9",
+    "bunches": 1631,
+    "vehicleHours": 25706,
+    "per100Hours": 6.3
+   },
+   {
+    "route": "4",
+    "bunches": 1526,
+    "vehicleHours": 21554,
+    "per100Hours": 7.1
+   },
+   {
+    "route": "77",
+    "bunches": 1483,
+    "vehicleHours": 20261,
+    "per100Hours": 7.3
+   },
+   {
+    "route": "72",
+    "bunches": 1410,
+    "vehicleHours": 16154,
+    "per100Hours": 8.7
+   },
+   {
+    "route": "63",
+    "bunches": 1279,
+    "vehicleHours": 14987,
+    "per100Hours": 8.5
+   },
+   {
+    "route": "74",
+    "bunches": 1249,
+    "vehicleHours": 14592,
+    "per100Hours": 8.6
+   },
+   {
+    "route": "60",
+    "bunches": 1204,
+    "vehicleHours": 15684,
+    "per100Hours": 7.7
+   },
+   {
+    "route": "81",
+    "bunches": 1132,
+    "vehicleHours": 10957,
+    "per100Hours": 10.3
+   },
+   {
+    "route": "36",
+    "bunches": 988,
+    "vehicleHours": 14082,
+    "per100Hours": 7
+   },
+   {
+    "route": "8",
+    "bunches": 974,
+    "vehicleHours": 21482,
+    "per100Hours": 4.5
+   },
+   {
+    "route": "12",
+    "bunches": 960,
+    "vehicleHours": 13372,
+    "per100Hours": 7.2
+   },
+   {
+    "route": "47",
+    "bunches": 894,
+    "vehicleHours": 13992,
+    "per100Hours": 6.4
+   },
+   {
+    "route": "147",
+    "bunches": 871,
+    "vehicleHours": 11133,
+    "per100Hours": 7.8
+   },
+   {
+    "route": "54",
+    "bunches": 863,
+    "vehicleHours": 12457,
+    "per100Hours": 6.9
+   },
+   {
+    "route": "85",
+    "bunches": 821,
+    "vehicleHours": 12378,
+    "per100Hours": 6.6
+   },
+   {
+    "route": "62",
+    "bunches": 751,
+    "vehicleHours": 12332,
+    "per100Hours": 6.1
+   },
+   {
+    "route": "94",
+    "bunches": 698,
+    "vehicleHours": 13205,
+    "per100Hours": 5.3
+   },
+   {
+    "route": "146",
+    "bunches": 697,
+    "vehicleHours": 12391,
+    "per100Hours": 5.6
+   },
+   {
+    "route": "76",
+    "bunches": 642,
+    "vehicleHours": 11281,
+    "per100Hours": 5.7
+   },
+   {
+    "route": "56",
+    "bunches": 635,
+    "vehicleHours": 10502,
+    "per100Hours": 6
+   },
+   {
+    "route": "J14",
+    "bunches": 622,
+    "vehicleHours": 13098,
+    "per100Hours": 4.7
+   },
+   {
+    "route": "29",
+    "bunches": 615,
+    "vehicleHours": 11436,
+    "per100Hours": 5.4
+   },
+   {
+    "route": "55",
+    "bunches": 561,
+    "vehicleHours": 12847,
+    "per100Hours": 4.4
+   },
+   {
+    "route": "50",
+    "bunches": 556,
+    "vehicleHours": 12383,
+    "per100Hours": 4.5
+   },
+   {
+    "route": "65",
+    "bunches": 552,
+    "vehicleHours": 10797,
+    "per100Hours": 5.1
+   },
+   {
+    "route": "70",
+    "bunches": 497,
+    "vehicleHours": 8906,
+    "per100Hours": 5.6
+   },
+   {
+    "route": "6",
+    "bunches": 493,
+    "vehicleHours": 11103,
+    "per100Hours": 4.4
+   },
+   {
+    "route": "80",
+    "bunches": 458,
+    "vehicleHours": 12410,
+    "per100Hours": 3.7
+   },
+   {
+    "route": "X49",
+    "bunches": 442,
+    "vehicleHours": 5224,
+    "per100Hours": 8.5
+   },
+   {
+    "route": "95",
+    "bunches": 431,
+    "vehicleHours": 10772,
+    "per100Hours": 4
+   },
+   {
+    "route": "152",
+    "bunches": 425,
+    "vehicleHours": 10621,
+    "per100Hours": 4
+   },
+   {
+    "route": "35",
+    "bunches": 365,
+    "vehicleHours": 10354,
+    "per100Hours": 3.5
+   },
+   {
+    "route": "92",
+    "bunches": 339,
+    "vehicleHours": 5898,
+    "per100Hours": 5.7
+   },
+   {
+    "route": "21",
+    "bunches": 318,
+    "vehicleHours": 10682,
+    "per100Hours": 3
+   },
+   {
+    "route": "71",
+    "bunches": 311,
+    "vehicleHours": 9286,
+    "per100Hours": 3.3
+   },
+   {
+    "route": "73",
+    "bunches": 310,
+    "vehicleHours": 7879,
+    "per100Hours": 3.9
+   },
+   {
+    "route": "91",
+    "bunches": 307,
+    "vehicleHours": 6409,
+    "per100Hours": 4.8
+   },
+   {
+    "route": "52",
+    "bunches": 302,
+    "vehicleHours": 10080,
+    "per100Hours": 3
+   },
+   {
+    "route": "78",
+    "bunches": 279,
+    "vehicleHours": 8753,
+    "per100Hours": 3.2
+   },
+   {
+    "route": "156",
+    "bunches": 262,
+    "vehicleHours": 4738,
+    "per100Hours": 5.5
+   },
+   {
+    "route": "126",
+    "bunches": 248,
+    "vehicleHours": 7211,
+    "per100Hours": 3.4
+   },
+   {
+    "route": "15",
+    "bunches": 242,
+    "vehicleHours": 8128,
+    "per100Hours": 3
+   },
+   {
+    "route": "157",
+    "bunches": 242,
+    "vehicleHours": 6383,
+    "per100Hours": 3.8
+   },
+   {
+    "route": "26",
+    "bunches": 240,
+    "vehicleHours": 4335,
+    "per100Hours": 5.5
+   },
+   {
+    "route": "28",
+    "bunches": 237,
+    "vehicleHours": 6848,
+    "per100Hours": 3.5
+   },
+   {
+    "route": "155",
+    "bunches": 206,
+    "vehicleHours": 6304,
+    "per100Hours": 3.3
+   },
+   {
+    "route": "X9",
+    "bunches": 201,
+    "vehicleHours": 6318,
+    "per100Hours": 3.2
+   },
+   {
+    "route": "34",
+    "bunches": 173,
+    "vehicleHours": 6858,
+    "per100Hours": 2.5
+   },
+   {
+    "route": "134",
+    "bunches": 170,
+    "vehicleHours": 1152,
+    "per100Hours": 14.8
+   },
+   {
+    "route": "37",
+    "bunches": 164,
+    "vehicleHours": 2802,
+    "per100Hours": 5.9
+   },
+   {
+    "route": "2",
+    "bunches": 161,
+    "vehicleHours": 2334,
+    "per100Hours": 6.9
+   },
+   {
+    "route": "148",
+    "bunches": 156,
+    "vehicleHours": 1334,
+    "per100Hours": 11.7
+   },
+   {
+    "route": "90",
+    "bunches": 132,
+    "vehicleHours": 5324,
+    "per100Hours": 2.5
+   },
+   {
+    "route": "84",
+    "bunches": 125,
+    "vehicleHours": 5080,
+    "per100Hours": 2.5
+   },
+   {
+    "route": "93",
+    "bunches": 107,
+    "vehicleHours": 6591,
+    "per100Hours": 1.6
+   },
+   {
+    "route": "135",
+    "bunches": 105,
+    "vehicleHours": 1424,
+    "per100Hours": 7.4
+   },
+   {
+    "route": "75",
+    "bunches": 100,
+    "vehicleHours": 8221,
+    "per100Hours": 1.2
+   },
+   {
+    "route": "143",
+    "bunches": 98,
+    "vehicleHours": 914
+   },
+   {
+    "route": "49B",
+    "bunches": 68,
+    "vehicleHours": 5023,
+    "per100Hours": 1.4
+   },
+   {
+    "route": "119",
+    "bunches": 67,
+    "vehicleHours": 5617,
+    "per100Hours": 1.2
+   },
+   {
+    "route": "87",
+    "bunches": 66,
+    "vehicleHours": 12609,
+    "per100Hours": 0.5
+   },
+   {
+    "route": "52A",
+    "bunches": 62,
+    "vehicleHours": 5811,
+    "per100Hours": 1.1
+   },
+   {
+    "route": "136",
+    "bunches": 61,
+    "vehicleHours": 1275,
+    "per100Hours": 4.8
+   },
+   {
+    "route": "172",
+    "bunches": 60,
+    "vehicleHours": 1932,
+    "per100Hours": 3.1
+   },
+   {
+    "route": "30",
+    "bunches": 56,
+    "vehicleHours": 5716,
+    "per100Hours": 1
+   },
+   {
+    "route": "18",
+    "bunches": 53,
+    "vehicleHours": 5396,
+    "per100Hours": 1
+   },
+   {
+    "route": "7",
+    "bunches": 53,
+    "vehicleHours": 5190,
+    "per100Hours": 1
+   },
+   {
+    "route": "X4",
+    "bunches": 50,
+    "vehicleHours": 3562,
+    "per100Hours": 1.4
+   },
+   {
+    "route": "97",
+    "bunches": 48,
+    "vehicleHours": 4459,
+    "per100Hours": 1.1
+   },
+   {
+    "route": "59",
+    "bunches": 47,
+    "vehicleHours": 4369,
+    "per100Hours": 1.1
+   },
+   {
+    "route": "201",
+    "bunches": 30,
+    "vehicleHours": 2802,
+    "per100Hours": 1.1
+   },
+   {
+    "route": "121",
+    "bunches": 29,
+    "vehicleHours": 1167,
+    "per100Hours": 2.5
+   },
+   {
+    "route": "53A",
+    "bunches": 26,
+    "vehicleHours": 6742,
+    "per100Hours": 0.4
+   },
+   {
+    "route": "111",
+    "bunches": 26,
+    "vehicleHours": 4433,
+    "per100Hours": 0.6
+   },
+   {
+    "route": "86",
+    "bunches": 24,
+    "vehicleHours": 3516,
+    "per100Hours": 0.7
+   },
+   {
+    "route": "103",
+    "bunches": 24,
+    "vehicleHours": 3888,
+    "per100Hours": 0.6
+   },
+   {
+    "route": "67",
+    "bunches": 23,
+    "vehicleHours": 9335,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "54B",
+    "bunches": 21,
+    "vehicleHours": 4959,
+    "per100Hours": 0.4
+   },
+   {
+    "route": "57",
+    "bunches": 21,
+    "vehicleHours": 2556,
+    "per100Hours": 0.8
+   },
+   {
+    "route": "8A",
+    "bunches": 20,
+    "vehicleHours": 4852,
+    "per100Hours": 0.4
+   },
+   {
+    "route": "44",
+    "bunches": 19,
+    "vehicleHours": 4972,
+    "per100Hours": 0.4
+   },
+   {
+    "route": "39",
+    "bunches": 17,
+    "vehicleHours": 3534,
+    "per100Hours": 0.5
+   },
+   {
+    "route": "169",
+    "bunches": 16,
+    "vehicleHours": 388
+   },
+   {
+    "route": "124",
+    "bunches": 16,
+    "vehicleHours": 1868,
+    "per100Hours": 0.9
+   },
+   {
+    "route": "81W",
+    "bunches": 13,
+    "vehicleHours": 2946,
+    "per100Hours": 0.4
+   },
+   {
+    "route": "115",
+    "bunches": 10,
+    "vehicleHours": 4241,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "125",
+    "bunches": 9,
+    "vehicleHours": 1062,
+    "per100Hours": 0.8
+   },
+   {
+    "route": "1",
+    "bunches": 9,
+    "vehicleHours": 1556,
+    "per100Hours": 0.6
+   },
+   {
+    "route": "24",
+    "bunches": 8,
+    "vehicleHours": 4135,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "108",
+    "bunches": 7,
+    "vehicleHours": 1407,
+    "per100Hours": 0.5
+   },
+   {
+    "route": "112",
+    "bunches": 7,
+    "vehicleHours": 3510,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "11",
+    "bunches": 6,
+    "vehicleHours": 2641,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "106",
+    "bunches": 5,
+    "vehicleHours": 2693,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "10",
+    "bunches": 5,
+    "vehicleHours": 1845,
+    "per100Hours": 0.3
+   },
+   {
+    "route": "62H",
+    "bunches": 4,
+    "vehicleHours": 1705,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "88",
+    "bunches": 4,
+    "vehicleHours": 2085,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "171",
+    "bunches": 4,
+    "vehicleHours": 908
+   },
+   {
+    "route": "96",
+    "bunches": 4,
+    "vehicleHours": 1246,
+    "per100Hours": 0.3
+   },
+   {
+    "route": "63W",
+    "bunches": 3,
+    "vehicleHours": 2360,
+    "per100Hours": 0.1
+   },
+   {
+    "route": "51",
+    "bunches": 3,
+    "vehicleHours": 2454,
+    "per100Hours": 0.1
+   },
+   {
+    "route": "54A",
+    "bunches": 2,
+    "vehicleHours": 1515,
+    "per100Hours": 0.1
+   },
+   {
+    "route": "120",
+    "bunches": 2,
+    "vehicleHours": 938
+   },
+   {
+    "route": "85A",
+    "bunches": 2,
+    "vehicleHours": 1308,
+    "per100Hours": 0.2
+   },
+   {
+    "route": "55N",
+    "bunches": 1,
+    "vehicleHours": 1344,
+    "per100Hours": 0.1
+   },
+   {
+    "route": "48",
+    "bunches": 1,
+    "vehicleHours": 1112,
+    "per100Hours": 0.1
+   },
+   {
+    "route": "192",
+    "bunches": 1,
+    "vehicleHours": 506
+   },
+   {
+    "route": "68",
+    "bunches": 1,
+    "vehicleHours": 2047,
+    "per100Hours": 0
+   },
+   {
+    "route": "100",
+    "bunches": 1,
+    "vehicleHours": 1100,
+    "per100Hours": 0.1
+   },
+   {
+    "route": "43",
+    "bunches": 1,
+    "vehicleHours": 2369,
+    "per100Hours": 0
+   },
+   {
+    "route": "206",
+    "bunches": 1,
+    "vehicleHours": 618
+   },
+   {
+    "route": "19",
+    "bunches": 1,
+    "vehicleHours": 300
+   },
+   {
+    "route": "N5",
+    "bunches": 1,
+    "vehicleHours": 951
+   }
+  ],
+  "byHour": [
+   95,
+   17,
+   5,
+   4,
+   28,
+   190,
+   963,
+   3211,
+   3739,
+   2556,
+   2129,
+   2383,
+   2925,
+   3305,
+   4218,
+   5896,
+   6658,
+   5904,
+   4020,
+   2271,
+   1408,
+   707,
+   421,
+   230
+  ],
+  "daily": {
+   "2026-09-28": 751,
+   "2026-09-29": 840,
+   "2026-09-30": 891,
+   "2026-10-01": 1035,
+   "2026-10-02": 1100,
+   "2026-10-03": 796,
+   "2026-10-04": 458,
+   "2026-10-05": 759,
+   "2026-10-06": 907,
+   "2026-10-07": 982,
+   "2026-10-08": 1033,
+   "2026-10-09": 990,
+   "2026-10-10": 724,
+   "2026-10-11": 322,
+   "2026-10-18": 356,
+   "2026-10-19": 707,
+   "2026-10-20": 860,
+   "2026-10-21": 867,
+   "2026-10-22": 951,
+   "2026-10-23": 912,
+   "2026-10-24": 669,
+   "2026-10-25": 383,
+   "2026-10-26": 616,
+   "2026-10-27": 733,
+   "2026-10-28": 826,
+   "2026-10-29": 821,
+   "2026-10-30": 910,
+   "2026-10-31": 627,
+   "2026-11-01": 433,
+   "2026-11-02": 583,
+   "2026-11-03": 697,
+   "2026-11-06": 929,
+   "2026-11-07": 661,
+   "2026-11-08": 413,
+   "2026-11-09": 813,
+   "2026-11-10": 970,
+   "2026-11-11": 555,
+   "2026-11-12": 869,
+   "2026-11-13": 899,
+   "2026-11-14": 614,
+   "2026-11-15": 374,
+   "2026-11-16": 813,
+   "2026-11-17": 952,
+   "2026-11-18": 938,
+   "2026-11-19": 903,
+   "2026-11-20": 1092,
+   "2026-11-21": 759,
+   "2026-11-22": 362,
+   "2026-11-23": 517,
+   "2026-11-24": 634,
+   "2026-11-25": 584,
+   "2026-11-26": 136,
+   "2026-11-27": 295,
+   "2026-11-28": 458,
+   "2026-11-29": 227,
+   "2026-11-30": 680,
+   "2026-12-01": 863,
+   "2026-12-02": 777,
+   "2026-12-03": 1007,
+   "2026-12-04": 1024,
+   "2026-12-05": 659,
+   "2026-12-06": 356,
+   "2026-12-07": 730,
+   "2026-12-08": 865,
+   "2026-12-09": 890,
+   "2026-12-10": 830,
+   "2026-12-11": 1024,
+   "2026-12-12": 726,
+   "2026-12-13": 338,
+   "2026-12-14": 636,
+   "2026-12-15": 908,
+   "2026-12-16": 815,
+   "2026-12-17": 849
+  },
+  "bySize": {
+   "2": 43325,
+   "3": 8678,
+   "4": 1054,
+   "5": 179,
+   "6": 37,
+   "7": 7,
+   "8": 3
+  },
+  "longest": [
+   {
+    "route": "53",
+    "near": "Pulaski & Elston",
+    "numbers": [
+     "1108",
+     "8014"
+    ],
+    "ts": 1793996252958,
+    "minutes": 131
+   },
+   {
+    "route": "53",
+    "near": "5400 N Pulaski",
+    "numbers": [
+     "1067",
+     "1250"
+    ],
+    "ts": 1795211553043,
+    "minutes": 128
+   },
+   {
+    "route": "9",
+    "near": "Ashland & Grace",
+    "numbers": [
+     "8732",
+     "8921"
+    ],
+    "ts": 1790885464626,
+    "minutes": 125
+   },
+   {
+    "route": "53",
+    "near": "Pulaski & Lawrence",
+    "numbers": [
+     "1173",
+     "8131"
+    ],
+    "ts": 1791497763081,
+    "minutes": 121
+   },
+   {
+    "route": "9",
+    "near": "Lawrence & Ashland",
+    "numbers": [
+     "1534",
+     "8914"
+    ],
+    "ts": 1790625243976,
+    "minutes": 121
+   },
+   {
+    "route": "53",
+    "near": "Pulaski & Altgeld",
+    "numbers": [
+     "1099",
+     "8818"
+    ],
+    "ts": 1795209363768,
+    "minutes": 119
+   },
+   {
+    "route": "94",
+    "near": "71st Street & California",
+    "numbers": [
+     "8078",
+     "8716"
+    ],
+    "ts": 1790799123712,
+    "minutes": 118
+   },
+   {
+    "route": "53",
+    "near": "Pulaski & Bryn Mawr",
+    "numbers": [
+     "1250",
+     "8715"
+    ],
+    "ts": 1791405962821,
+    "minutes": 117
+   },
+   {
+    "route": "53",
+    "near": "Pulaski & Montrose",
+    "numbers": [
+     "1436",
+     "8616"
+    ],
+    "ts": 1790711763474,
+    "minutes": 115
+   },
+   {
+    "route": "53",
+    "near": "Pulaski & 59th Street",
+    "numbers": [
+     "1026",
+     "8615"
+    ],
+    "ts": 1796938473487,
+    "minutes": 109
+   }
+  ],
+  "biggest": [
+   {
+    "route": "66",
+    "ts": 1795006653336,
+    "minutes": 266,
+    "vehicles": 8,
+    "vehiclesEver": 34,
+    "near": "Grand & Union",
+    "withinFt": 1350,
+    "numbers": [
+     "1102",
+     "1246",
+     "1371",
+     "1382",
+     "609",
+     "8651",
+     "8719",
+     "8870"
+    ]
+   },
+   {
+    "route": "66",
+    "ts": 1795093503669,
+    "minutes": 190,
+    "vehicles": 8,
+    "vehiclesEver": 31,
+    "near": "Grand & Union",
+    "withinFt": 1248,
+    "numbers": [
+     "1119",
+     "608",
+     "609",
+     "8014",
+     "8577",
+     "8584",
+     "8659",
+     "8760"
+    ]
+   },
+   {
+    "route": "66",
+    "ts": 1795294203063,
+    "minutes": 109,
+    "vehicles": 8,
+    "vehiclesEver": 12,
+    "near": "Grand & Union",
+    "withinFt": 818,
+    "numbers": [
+     "1090",
+     "1126",
+     "1127",
+     "1245",
+     "8173",
+     "8174",
+     "8590",
+     "8824"
+    ]
+   },
+   {
+    "route": "66",
+    "ts": 1796216853453,
+    "minutes": 256,
+    "vehicles": 7,
+    "vehiclesEver": 27,
+    "near": "Grand & Union",
+    "withinFt": 1080,
+    "numbers": [
+     "1243",
+     "1247",
+     "8101",
+     "8169",
+     "8172",
+     "8654",
+     "8817"
+    ]
+   },
+   {
+    "route": "151",
+    "ts": 1791657183849,
+    "minutes": 125,
+    "vehicles": 7,
+    "vehiclesEver": 11,
+    "near": "Michigan & Erie",
+    "withinFt": 1428,
+    "numbers": [
+     "1178",
+     "4015",
+     "4128",
+     "4160",
+     "4165",
+     "4367",
+     "4394"
+    ]
+   },
+   {
+    "route": "66",
+    "ts": 1797341073124,
+    "minutes": 122,
+    "vehicles": 7,
+    "vehiclesEver": 20,
+    "near": "Grand & Union",
+    "withinFt": 1597,
+    "numbers": [
+     "1102",
+     "1919",
+     "621",
+     "8174",
+     "8300",
+     "8663",
+     "8884"
+    ]
+   },
+   {
+    "route": "66",
+    "ts": 1795180592685,
+    "minutes": 95,
+    "vehicles": 7,
+    "vehiclesEver": 15,
+    "near": "530 W Grand",
+    "withinFt": 1814,
+    "numbers": [
+     "606",
+     "608",
+     "612",
+     "8168",
+     "8658",
+     "8671",
+     "8721"
+    ]
+   },
+   {
+    "route": "72",
+    "ts": 1793392803831,
+    "minutes": 95,
+    "vehicles": 7,
+    "vehiclesEver": 7,
+    "near": "North Ave & Orchard",
+    "withinFt": 1984,
+    "numbers": [
+     "1099",
+     "1104",
+     "1173",
+     "1429",
+     "1503",
+     "8593",
+     "8937"
+    ]
+   },
+   {
+    "route": "66",
+    "ts": 1796337425049,
+    "minutes": 77,
+    "vehicles": 7,
+    "vehiclesEver": 8,
+    "near": "Grand & Kingsbury",
+    "withinFt": 2375,
+    "numbers": [
+     "1194",
+     "1351",
+     "606",
+     "621",
+     "8587",
+     "8693",
+     "8864"
+    ]
+   },
+   {
+    "route": "66",
+    "ts": 1793472903605,
+    "minutes": 16,
+    "vehicles": 7,
+    "vehiclesEver": 10,
+    "near": "Chicago & LaSalle",
+    "withinFt": 655,
+    "numbers": [
+     "1154",
+     "1194",
+     "1373",
+     "8157",
+     "8673",
+     "8864",
+     "8878"
+    ]
+   }
+  ],
+  "maxFixAgeSeconds": 45,
+  "excludedDays": [
+   "2026-10-12",
+   "2026-10-13",
+   "2026-10-14",
+   "2026-10-15",
+   "2026-10-16",
+   "2026-10-17",
+   "2026-11-04",
+   "2026-11-05"
+  ],
+  "untimedDays": []
+ },
+ "train": {
+  "days": [
+   "2026-11-01",
+   "2026-11-02",
+   "2026-11-03",
+   "2026-11-06",
+   "2026-11-07",
+   "2026-11-08",
+   "2026-11-09",
+   "2026-11-10",
+   "2026-11-11",
+   "2026-11-12",
+   "2026-11-13",
+   "2026-11-14",
+   "2026-11-15",
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-21",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17"
+  ],
+  "bunches": 830,
+  "droppedBrief": 9900,
+  "medianMinutes": 8,
+  "sensitivity": {
+   "minTogether": [
+    {
+     "minutes": 5,
+     "bunches": 830
+    },
+    {
+     "minutes": 10,
+     "bunches": 279
+    },
+    {
+     "minutes": 15,
+     "bunches": 118
+    }
+   ],
+   "reform": [
+    {
+     "minutes": 5,
+     "bunches": 665
+    },
+    {
+     "minutes": 10,
+     "bunches": 830
+    },
+    {
+     "minutes": 15,
+     "bunches": 886
+    }
+   ]
+  },
+  "routes": [
+   {
+    "route": "blue",
+    "bunches": 285,
+    "vehicleHours": 17827,
+    "per100Hours": 1.6
+   },
+   {
+    "route": "red",
+    "bunches": 237,
+    "vehicleHours": 16754,
+    "per100Hours": 1.4
+   },
+   {
+    "route": "brn",
+    "bunches": 161,
+    "vehicleHours": 8030,
+    "per100Hours": 2
+   },
+   {
+    "route": "p",
+    "bunches": 84,
+    "vehicleHours": 4149,
+    "per100Hours": 2
+   },
+   {
+    "route": "g",
+    "bunches": 29,
+    "vehicleHours": 10059,
+    "per100Hours": 0.3
+   },
+   {
+    "route": "org",
+    "bunches": 20,
+    "vehicleHours": 5426,
+    "per100Hours": 0.4
+   },
+   {
+    "route": "pink",
+    "bunches": 14,
+    "vehicleHours": 5018,
+    "per100Hours": 0.3
+   }
+  ],
+  "byHour": [
+   1,
+   3,
+   0,
+   0,
+   6,
+   0,
+   6,
+   63,
+   105,
+   67,
+   61,
+   50,
+   34,
+   44,
+   27,
+   44,
+   99,
+   111,
+   42,
+   21,
+   20,
+   13,
+   6,
+   7
+  ],
+  "daily": {
+   "2026-11-01": 3,
+   "2026-11-02": 21,
+   "2026-11-03": 19,
+   "2026-11-06": 17,
+   "2026-11-07": 1,
+   "2026-11-08": 0,
+   "2026-11-09": 33,
+   "2026-11-10": 22,
+   "2026-11-11": 23,
+   "2026-11-12": 26,
+   "2026-11-13": 15,
+   "2026-11-14": 1,
+   "2026-11-15": 3,
+   "2026-11-16": 26,
+   "2026-11-17": 36,
+   "2026-11-18": 29,
+   "2026-11-19": 28,
+   "2026-11-20": 23,
+   "2026-11-21": 16,
+   "2026-11-22": 0,
+   "2026-11-23": 27,
+   "2026-11-24": 20,
+   "2026-11-25": 22,
+   "2026-11-26": 1,
+   "2026-11-27": 17,
+   "2026-11-28": 10,
+   "2026-11-29": 3,
+   "2026-11-30": 25,
+   "2026-12-01": 21,
+   "2026-12-02": 33,
+   "2026-12-03": 33,
+   "2026-12-04": 26,
+   "2026-12-05": 10,
+   "2026-12-06": 3,
+   "2026-12-07": 28,
+   "2026-12-08": 26,
+   "2026-12-09": 31,
+   "2026-12-10": 29,
+   "2026-12-11": 22,
+   "2026-12-12": 7,
+   "2026-12-13": 1,
+   "2026-12-14": 20,
+   "2026-12-15": 20,
+   "2026-12-16": 19,
+   "2026-12-17": 34
+  },
+  "bySize": {
+   "2": 525,
+   "3": 269,
+   "4": 34,
+   "5": 2
+  },
+  "longest": [
+   {
+    "route": "blue",
+    "near": "Damen",
+    "numbers": [
+     "113",
+     "208"
+    ],
+    "ts": 1796652092460,
+    "minutes": 48
+   },
+   {
+    "route": "brn",
+    "near": "Harold Washington Library-State/Van Buren",
+    "numbers": [
+     "423",
+     "433"
+    ],
+    "ts": 1795131542838,
+    "minutes": 48
+   },
+   {
+    "route": "red",
+    "near": "Granville",
+    "numbers": [
+     "1225",
+     "818"
+    ],
+    "ts": 1795301762366,
+    "minutes": 46
+   },
+   {
+    "route": "blue",
+    "near": "Clark/Lake",
+    "numbers": [
+     "119",
+     "212"
+    ],
+    "ts": 1796828942298,
+    "minutes": 45
+   },
+   {
+    "route": "blue",
+    "near": "Grand",
+    "numbers": [
+     "124",
+     "138"
+    ],
+    "ts": 1796333823009,
+    "minutes": 44
+   },
+   {
+    "route": "brn",
+    "near": "Harold Washington Library-State/Van Buren",
+    "numbers": [
+     "422",
+     "428"
+    ],
+    "ts": 1796532812909,
+    "minutes": 42
+   },
+   {
+    "route": "red",
+    "near": "Granville",
+    "numbers": [
+     "840",
+     "928"
+    ],
+    "ts": 1794537722952,
+    "minutes": 41
+   },
+   {
+    "route": "blue",
+    "near": "Chicago",
+    "numbers": [
+     "119",
+     "212"
+    ],
+    "ts": 1794929252422,
+    "minutes": 40
+   },
+   {
+    "route": "brn",
+    "near": "Washington/Wells",
+    "numbers": [
+     "421",
+     "435"
+    ],
+    "ts": 1794873301781,
+    "minutes": 40
+   },
+   {
+    "route": "blue",
+    "near": "Jackson",
+    "numbers": [
+     "119",
+     "120"
+    ],
+    "ts": 1794409652254,
+    "minutes": 39
+   }
+  ],
+  "biggest": [
+   {
+    "route": "blue",
+    "ts": 1793973841323,
+    "minutes": 63,
+    "vehicles": 5,
+    "vehiclesEver": 15,
+    "near": "UIC-Halsted",
+    "withinFt": 6506,
+    "numbers": [
+     "118",
+     "119",
+     "208",
+     "209",
+     "213"
+    ]
+   },
+   {
+    "route": "red",
+    "ts": 1797374822653,
+    "minutes": 51,
+    "vehicles": 5,
+    "vehiclesEver": 11,
+    "near": "Berwyn",
+    "withinFt": 5971,
+    "numbers": [
+     "826",
+     "829",
+     "921",
+     "922",
+     "933"
+    ]
+   },
+   {
+    "route": "blue",
+    "ts": 1794928323091,
+    "minutes": 50,
+    "vehicles": 4,
+    "vehiclesEver": 10,
+    "near": "Division",
+    "withinFt": 3486,
+    "numbers": [
+     "120",
+     "124",
+     "201",
+     "215"
+    ]
+   },
+   {
+    "route": "blue",
+    "ts": 1796651192591,
+    "minutes": 48,
+    "vehicles": 4,
+    "vehiclesEver": 16,
+    "near": "UIC-Halsted",
+    "withinFt": 5367,
+    "numbers": [
+     "114",
+     "115",
+     "130",
+     "305"
+    ]
+   },
+   {
+    "route": "red",
+    "ts": 1794955712302,
+    "minutes": 45,
+    "vehicles": 4,
+    "vehiclesEver": 9,
+    "near": "Sheridan",
+    "withinFt": 3949,
+    "numbers": [
+     "826",
+     "921",
+     "922",
+     "933"
+    ]
+   },
+   {
+    "route": "blue",
+    "ts": 1796332052788,
+    "minutes": 37,
+    "vehicles": 4,
+    "vehiclesEver": 5,
+    "near": "UIC-Halsted",
+    "withinFt": 5322,
+    "numbers": [
+     "124",
+     "126",
+     "214",
+     "218"
+    ]
+   },
+   {
+    "route": "red",
+    "ts": 1794524521892,
+    "minutes": 34,
+    "vehicles": 4,
+    "vehiclesEver": 8,
+    "near": "Bryn Mawr",
+    "withinFt": 5027,
+    "numbers": [
+     "825",
+     "829",
+     "933",
+     "935"
+    ]
+   },
+   {
+    "route": "red",
+    "ts": 1794608732156,
+    "minutes": 33,
+    "vehicles": 4,
+    "vehiclesEver": 9,
+    "near": "Sheridan",
+    "withinFt": 4733,
+    "numbers": [
+     "827",
+     "921",
+     "930",
+     "931"
+    ]
+   },
+   {
+    "route": "red",
+    "ts": 1795562042355,
+    "minutes": 32,
+    "vehicles": 4,
+    "vehiclesEver": 10,
+    "near": "Bryn Mawr",
+    "withinFt": 5027,
+    "numbers": [
+     "824",
+     "829",
+     "934",
+     "935"
+    ]
+   },
+   {
+    "route": "brn",
+    "ts": 1795131542838,
+    "minutes": 31,
+    "vehicles": 4,
+    "vehiclesEver": 5,
+    "near": "Southport",
+    "withinFt": 5426,
+    "numbers": [
+     "423",
+     "425",
+     "433",
+     "434"
+    ]
+   }
+  ],
+  "maxFixAgeSeconds": 90,
+  "excludedDays": [
+   "2026-11-04",
+   "2026-11-05"
+  ],
+  "untimedDays": [
+   "2026-09-28",
+   "2026-09-29",
+   "2026-09-30",
+   "2026-10-01",
+   "2026-10-02",
+   "2026-10-03",
+   "2026-10-04",
+   "2026-10-05",
+   "2026-10-06",
+   "2026-10-07",
+   "2026-10-08",
+   "2026-10-09",
+   "2026-10-10",
+   "2026-10-11",
+   "2026-10-12",
+   "2026-10-13",
+   "2026-10-14",
+   "2026-10-15",
+   "2026-10-16",
+   "2026-10-17",
+   "2026-10-18",
+   "2026-10-19",
+   "2026-10-20",
+   "2026-10-21",
+   "2026-10-22",
+   "2026-10-23",
+   "2026-10-24",
+   "2026-10-25",
+   "2026-10-26",
+   "2026-10-27",
+   "2026-10-28",
+   "2026-10-29",
+   "2026-10-30",
+   "2026-10-31"
+  ]
+ }
+}

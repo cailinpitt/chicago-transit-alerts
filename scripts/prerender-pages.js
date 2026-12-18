@@ -72,6 +72,8 @@ const DAY_TPL = resolve(__dirname, 'og-day-template.html');
 const WEEK_TPL = resolve(__dirname, 'og-week-template.html');
 const SYSTEM_TPL = resolve(__dirname, 'og-system-template.html');
 const INDEX_TPL = resolve(__dirname, 'og-index-template.html');
+const WRAPPED_TPL = resolve(__dirname, 'og-wrapped-template.html');
+const WRAPPED_DATA = resolve(DIST, 'data', 'wrapped-2026.json');
 const CACHE = resolve(ROOT, '.og-cache-pages');
 const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY ?? 6);
 
@@ -205,6 +207,27 @@ function calendarSubtitle(dailyPayload) {
   return `${total} incident${total === 1 ? '' : 's'} across ${span} day${span === 1 ? '' : 's'}`;
 }
 
+// Headline figures for the /2026-wrapped card, taken from the page's own stories
+// (the ones picked for the share thread first).
+function buildWrappedStatsHtml(wrapped) {
+  const stories = wrapped.sections.flatMap((s) => s.stories);
+  // Round-robin across the modes' threads so no one mode fills the card.
+  const threads = Object.values(Object.groupBy(wrapped.share ?? [], (s) => s.mode ?? '')).map(
+    (list) => list.map((s) => stories.find((st) => st.id === s.story_id)).filter((st) => st?.stat),
+  );
+  const shared = Array.from({ length: Math.max(0, ...threads.map((t) => t.length)) }, (_, i) =>
+    threads.map((t) => t[i]),
+  ).flat();
+  return [...new Set([...shared, ...stories])]
+    .filter((s) => s?.stat)
+    .slice(0, 4)
+    .map(
+      (s) =>
+        `<div class="stat"><p class="stat-value">${escHtml(s.stat.value)}</p><p class="stat-label">${escHtml(s.stat.label)}</p></div>`,
+    )
+    .join('');
+}
+
 // Compute which train lines and bus routes currently have an active
 // disruption (alert or observation that hasn't resolved). The OG card
 // switches into an "Active disruption" variant for those, so a shared
@@ -259,6 +282,21 @@ function planPages(payload, dailyPayload, metraFlat = { alerts: [], observations
       desc: 'A 12-month heatmap of daily CTA service alerts and bot-detected disruptions — archived on chicagotransitalerts.app.',
       subtitle,
       gridHtml,
+    });
+  }
+
+  // Year in review — only once the generator has written its data file.
+  if (existsSync(WRAPPED_DATA)) {
+    const wrapped = JSON.parse(readFileSync(WRAPPED_DATA, 'utf8'));
+    pages.push({
+      kind: 'wrapped',
+      slug: '2026-wrapped',
+      outDir: resolve(DIST, '2026-wrapped'),
+      url: `${SITE}/2026-wrapped`,
+      path: '/2026-wrapped',
+      ogTitle: `${wrapped.year} Wrapped · Chicago Transit Alerts`,
+      desc: `The ${wrapped.year} year in review for CTA and Metra, by line and route: disruptions, outages, and service patterns recorded by chicagotransitalerts.app (unofficial).`,
+      statsHtml: buildWrappedStatsHtml(wrapped),
     });
   }
 
@@ -767,6 +805,8 @@ function trailFor(page) {
       return topLevelTrail('Accessibility');
     case 'stats':
       return topLevelTrail('Stats');
+    case 'wrapped':
+      return topLevelTrail('2026 Wrapped');
     case 'index':
       return topLevelTrail(page.title);
     case 'line':
@@ -977,6 +1017,8 @@ function signatureFor(page, templateHash) {
     payload = { kind: 'calendar', sub: page.subtitle, grid: page.gridHtml };
   } else if (page.kind === 'stats') {
     payload = { kind: 'stats', sub: page.subtitle, stats: page.statsHtml };
+  } else if (page.kind === 'wrapped') {
+    payload = { kind: 'wrapped', stats: page.statsHtml };
   } else if (page.kind === 'compare') {
     // Static template — content is fully baked in. The template hash
     // (mixed in below) is the only thing that can change the PNG.
@@ -1069,6 +1111,8 @@ async function main() {
   const weekTpl = readFileSync(WEEK_TPL, 'utf8');
   const systemTpl = readFileSync(SYSTEM_TPL, 'utf8');
   const indexTpl = readFileSync(INDEX_TPL, 'utf8');
+  const wrappedTpl = readFileSync(WRAPPED_TPL, 'utf8');
+  const wrappedHash = createHash('sha256').update(wrappedTpl).digest('hex').slice(0, 16);
   const lineHash = createHash('sha256').update(lineTpl).digest('hex').slice(0, 16);
   const stationHash = createHash('sha256').update(stationTpl).digest('hex').slice(0, 16);
   const calendarHash = calendarTpl
@@ -1110,6 +1154,7 @@ async function main() {
     else if (page.kind === 'week') tplHash = weekHash;
     else if (page.kind === 'system') tplHash = systemHash;
     else if (page.kind === 'index') tplHash = indexHash;
+    else if (page.kind === 'wrapped') tplHash = wrappedHash;
     else tplHash = lineHash;
     const sig = signatureFor(page, tplHash);
 
@@ -1138,6 +1183,7 @@ async function main() {
     else if (page.kind === 'week') html = fillWeekTemplate(weekTpl, page);
     else if (page.kind === 'system') html = fillSystemTemplate(systemTpl, page);
     else if (page.kind === 'index') html = fillIndexTemplate(indexTpl, page);
+    else if (page.kind === 'wrapped') html = wrappedTpl.replace('__STATS__', () => page.statsHtml);
     else html = fillLineTemplate(lineTpl, page);
     renders.push({ page, html, cacheDir, cachedPng, cachedSig, sig });
   }

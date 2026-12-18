@@ -21,6 +21,12 @@ export default function Footer() {
           About
         </a>
         <a
+          href="/2026-wrapped"
+          className="hover:text-slate-600 dark:hover:text-slate-300 transition-colors"
+        >
+          2026 Wrapped
+        </a>
+        <a
           href="/subscribe"
           className="hover:text-slate-600 dark:hover:text-slate-300 transition-colors"
         >

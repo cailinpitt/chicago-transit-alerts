@@ -78,6 +78,9 @@ function main() {
   // Singletons.
   entries.push(urlEntry(`${SITE}/calendar`, generatedIso, 'daily', 0.7));
   entries.push(urlEntry(`${SITE}/stats`, generatedIso, 'daily', 0.7));
+  if (existsSync(resolve(DIST, 'data', 'wrapped-2026.json'))) {
+    entries.push(urlEntry(`${SITE}/2026-wrapped`, generatedIso, 'weekly', 0.8));
+  }
   entries.push(urlEntry(`${SITE}/compare`, generatedIso, 'monthly', 0.5));
   entries.push(urlEntry(`${SITE}/accessibility`, generatedIso, 'daily', 0.7));
   entries.push(urlEntry(`${SITE}/system/trains`, generatedIso, 'daily', 0.7));
